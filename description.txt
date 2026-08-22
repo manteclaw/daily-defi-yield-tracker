@@ -1,0 +1,1 @@
+Daily DeFi yield tracking dataset for Base L2. Tracks APY, TVL, utilization rates, and fees across Aerodrome, Aave V3, Morpho, Uniswap V3, and Compound V3. Includes 30-day and 7-day rolling averages, reward token yields, and risk ratings. Updated daily via on-chain data aggregation. 10 rows of historical data, growing. Free for research and commercial use (MIT).
